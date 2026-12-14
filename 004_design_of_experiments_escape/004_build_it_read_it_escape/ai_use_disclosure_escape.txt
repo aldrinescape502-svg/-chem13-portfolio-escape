@@ -1,1 +1,24 @@
+AI AND SOFTWARE USE DISCLOSURE
+CHEM 13 - Organic Chemistry (Lecture)
+Asynchronous Activity No. 4 - Build It, Read It
 
+CLAUDE (Anthropic), AI assistant
+ 
+Used for:
+- Explaining statistical and chemistry concepts (Lenth's method, Box-Cox,
+  curvature, the CCD, Le Chatelier's principle, the SN1 rate law, Arrhenius).
+- Rewording and editing text I wrote from my DOE Workbench results for the
+  case-sheet panels, and checking that my numbers, equations, spot checks
+  and averages were consistent with the data.
+- Writing the conclusion paragraphs from my short answers to its
+  chemistry questions, which I then reviewed and edited.
+- Showing the method for the activation-energy range in Case 4 and checking
+  the expected values against my DOE Workbench output.
+ 
+All analysis numbers in the portfolio come from my own DOE Workbench project
+files. I checked every value against my own screen before including it, and I
+am responsible for the correctness of every number, model and explanation.
+
+ChatGPT (OpenAI)
+I used ChatGPT as an AI-assisted tool to help organize the case study discussions, clarify chemistry concepts, and improve the wording and presentation of my responses. 
+The AI-generated suggestions were treated as a guide, and the final work should be reviewed and checked against the activity instructions, calculations, and DOE Workbench results.
